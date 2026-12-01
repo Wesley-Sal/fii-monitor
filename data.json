@@ -1,87 +1,87 @@
 {
-  "atualizado_em": "30/11/2026 19:17",
-  "atualizado_ts": 1796077062,
+  "atualizado_em": "01/12/2026 12:03",
+  "atualizado_ts": 1796137407,
   "intervalo_min": 60,
   "fundos": [
     {
       "ticker": "GARE11",
-      "preco": 8.23,
-      "dia_pct": -0.72,
-      "mes_pct": 0.86,
+      "preco": 8.06,
+      "dia_pct": -2.07,
+      "mes_pct": -1.47,
       "min_52s": 7.84,
       "max_52s": 9.14,
       "ultimo_provento": 0.083,
-      "dy_12m_pct": 12.1
+      "dy_12m_pct": 12.36
     },
     {
       "ticker": "FGAA11",
-      "preco": 8.05,
-      "dia_pct": 1.26,
-      "mes_pct": 1.26,
+      "preco": 8.13,
+      "dia_pct": 0.99,
+      "mes_pct": 6.0,
       "min_52s": 7.6,
       "max_52s": 9.44,
       "ultimo_provento": 0.11,
-      "dy_12m_pct": 16.96
+      "dy_12m_pct": 16.79
     },
     {
       "ticker": "RZAG11",
-      "preco": 7.86,
-      "dia_pct": 1.03,
-      "mes_pct": -5.87,
+      "preco": 7.78,
+      "dia_pct": -1.02,
+      "mes_pct": -5.7,
       "min_52s": 7.18,
       "max_52s": 9.53,
       "ultimo_provento": 0.125,
-      "dy_12m_pct": 19.08
+      "dy_12m_pct": 19.28
     },
     {
       "ticker": "CPTS11",
-      "preco": 7.04,
-      "dia_pct": 1.59,
-      "mes_pct": 0.57,
+      "preco": 7.0,
+      "dia_pct": -0.57,
+      "mes_pct": 1.89,
       "min_52s": 6.5,
       "max_52s": 8.17,
       "ultimo_provento": 0.09,
-      "dy_12m_pct": 15.34
+      "dy_12m_pct": 15.43
     },
     {
       "ticker": "SNAG11",
-      "preco": 9.57,
-      "dia_pct": 0.21,
-      "mes_pct": -0.52,
+      "preco": 9.58,
+      "dia_pct": 0.1,
+      "mes_pct": 1.05,
       "min_52s": 9.31,
       "max_52s": 11.27,
       "ultimo_provento": 0.12,
-      "dy_12m_pct": 16.41
+      "dy_12m_pct": 16.39
     },
     {
       "ticker": "SNEL11",
-      "preco": 7.33,
-      "dia_pct": -4.06,
-      "mes_pct": -3.43,
+      "preco": 7.16,
+      "dia_pct": -2.32,
+      "mes_pct": -4.91,
       "min_52s": 6.79,
       "max_52s": 8.83,
       "ultimo_provento": 0.1,
-      "dy_12m_pct": 16.37
+      "dy_12m_pct": 16.76
     },
     {
       "ticker": "TRXF11",
-      "preco": 57.0,
-      "dia_pct": -0.12,
-      "mes_pct": -12.98,
+      "preco": 54.79,
+      "dia_pct": -3.88,
+      "mes_pct": -18.69,
       "min_52s": 52.85,
       "max_52s": 100.35,
       "ultimo_provento": 0.93,
-      "dy_12m_pct": 20.7
+      "dy_12m_pct": 21.54
     },
     {
       "ticker": "BODB11",
-      "preco": 7.27,
-      "dia_pct": 0.0,
-      "mes_pct": 0.83,
+      "preco": 7.17,
+      "dia_pct": -1.38,
+      "mes_pct": -0.97,
       "min_52s": 7.03,
       "max_52s": 8.15,
       "ultimo_provento": 0.09,
-      "dy_12m_pct": 15.54
+      "dy_12m_pct": 15.76
     }
   ],
   "erros": []
