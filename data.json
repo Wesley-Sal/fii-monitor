@@ -1,47 +1,47 @@
 {
-  "atualizado_em": "03/12/2026 14:32",
-  "atualizado_ts": 1796319133,
+  "atualizado_em": "03/12/2026 16:28",
+  "atualizado_ts": 1796326118,
   "intervalo_min": 60,
   "fundos": [
     {
       "ticker": "GARE11",
-      "preco": 7.97,
-      "dia_pct": -0.25,
-      "mes_pct": 0.63,
+      "preco": 7.94,
+      "dia_pct": -0.63,
+      "mes_pct": 0.25,
       "min_52s": 7.84,
       "max_52s": 9.12,
       "ultimo_provento": 0.083,
-      "dy_12m_pct": 12.5
+      "dy_12m_pct": 12.54
     },
     {
       "ticker": "FGAA11",
-      "preco": 8.06,
-      "dia_pct": 0.37,
-      "mes_pct": 5.08,
+      "preco": 8.01,
+      "dia_pct": -0.25,
+      "mes_pct": 4.43,
       "min_52s": 7.6,
       "max_52s": 9.44,
       "ultimo_provento": 0.11,
-      "dy_12m_pct": 16.94
+      "dy_12m_pct": 17.04
     },
     {
       "ticker": "RZAG11",
-      "preco": 7.65,
-      "dia_pct": 0.0,
-      "mes_pct": -1.92,
+      "preco": 7.62,
+      "dia_pct": -0.39,
+      "mes_pct": -2.31,
       "min_52s": 7.18,
       "max_52s": 9.53,
       "ultimo_provento": 0.125,
-      "dy_12m_pct": 19.61
+      "dy_12m_pct": 19.69
     },
     {
       "ticker": "CPTS11",
-      "preco": 6.92,
-      "dia_pct": -0.43,
-      "mes_pct": 0.87,
+      "preco": 6.91,
+      "dia_pct": -0.58,
+      "mes_pct": 0.73,
       "min_52s": 6.5,
       "max_52s": 8.17,
       "ultimo_provento": 0.09,
-      "dy_12m_pct": 15.61
+      "dy_12m_pct": 15.63
     },
     {
       "ticker": "SNAG11",
@@ -65,23 +65,23 @@
     },
     {
       "ticker": "TRXF11",
-      "preco": 53.16,
-      "dia_pct": -2.1,
-      "mes_pct": -15.35,
+      "preco": 53.21,
+      "dia_pct": -2.01,
+      "mes_pct": -15.27,
       "min_52s": 52.85,
       "max_52s": 100.18,
       "ultimo_provento": 0.93,
-      "dy_12m_pct": 22.2
+      "dy_12m_pct": 22.18
     },
     {
       "ticker": "BODB11",
-      "preco": 7.1,
-      "dia_pct": -1.11,
-      "mes_pct": -1.53,
+      "preco": 7.11,
+      "dia_pct": -0.97,
+      "mes_pct": -1.39,
       "min_52s": 7.03,
       "max_52s": 8.15,
       "ultimo_provento": 0.09,
-      "dy_12m_pct": 15.92
+      "dy_12m_pct": 15.89
     }
   ],
   "erros": []
